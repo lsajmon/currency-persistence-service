@@ -1,0 +1,13 @@
+nbp:
+  api:
+    base-url: localhost:9999
+rabbit:
+  rates-queue-name: rates_queue
+spring:
+  datasource:
+    url: jdbc:h2:mem:mydb
+    username: sa
+    password: password
+    driverClassName: org.h2.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
