@@ -15,8 +15,7 @@ public class CurrencyRateListener {
 
     @RabbitListener(queues = "${rabbit.rates-queue-name}")
     public void handleCurrencyRates(CurrencyRatesDto currencyRatesDto){
-        log.info("Currency rates: {}" , currencyRatesDto);
         currencyRateService.saveToDatabase(currencyRatesDto);
-        log.info("Currency rates saved succesfully");
+        log.info("Currency rates saved {}", currencyRatesDto);
     }
 }

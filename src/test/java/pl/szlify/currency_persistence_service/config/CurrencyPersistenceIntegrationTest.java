@@ -1,6 +1,5 @@
 package pl.szlify.currency_persistence_service.config;
 
-import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.amqp.rabbit.core.RabbitTemplate;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -12,7 +11,7 @@ import org.springframework.test.context.DynamicPropertySource;
 import org.testcontainers.containers.RabbitMQContainer;
 import org.testcontainers.junit.jupiter.Container;
 import org.testcontainers.junit.jupiter.Testcontainers;
-import pl.szlify.currency_persistence_service.entity.CurrencyRates;
+import pl.szlify.currency_persistence_service.model.CurrencyRates;
 import pl.szlify.currency_persistence_service.model.CurrencyRatesDto;
 import pl.szlify.currency_persistence_service.repository.CurrencyRatesRepository;
 

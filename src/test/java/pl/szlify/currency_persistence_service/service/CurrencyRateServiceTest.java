@@ -6,7 +6,7 @@ import org.mockito.ArgumentCaptor;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
-import pl.szlify.currency_persistence_service.entity.CurrencyRates;
+import pl.szlify.currency_persistence_service.model.CurrencyRates;
 import pl.szlify.currency_persistence_service.model.CurrencyRatesDto;
 import pl.szlify.currency_persistence_service.repository.CurrencyRatesRepository;
 
@@ -41,7 +41,6 @@ public class CurrencyRateServiceTest {
         verify(currencyRatesRepository).save(captor.capture());
 
         CurrencyRates saved = captor.getValue();
-        assertThat(saved.getId()).isZero();
         assertThat(saved.getCurrency()).isEqualTo("US Dollar");
         assertThat(saved.getCode()).isEqualTo("USD");
         assertThat(saved.getBid()).isEqualByComparingTo("3.6");

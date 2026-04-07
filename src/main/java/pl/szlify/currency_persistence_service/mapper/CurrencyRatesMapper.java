@@ -1,6 +1,6 @@
 package pl.szlify.currency_persistence_service.mapper;
 
-import pl.szlify.currency_persistence_service.entity.CurrencyRates;
+import pl.szlify.currency_persistence_service.model.CurrencyRates;
 import pl.szlify.currency_persistence_service.model.CurrencyRatesDto;
 
 

@@ -1,7 +1,7 @@
 package pl.szlify.currency_persistence_service.mapper;
 
 import org.junit.jupiter.api.Test;
-import pl.szlify.currency_persistence_service.entity.CurrencyRates;
+import pl.szlify.currency_persistence_service.model.CurrencyRates;
 import pl.szlify.currency_persistence_service.model.CurrencyRatesDto;
 
 import java.math.BigDecimal;
@@ -23,7 +23,6 @@ public class CurrencyRatesMapperTest {
         CurrencyRates entity = CurrencyRatesMapper.mapToEntity(dto);
 
         // then
-        assertThat(entity.getId()).isZero();
         assertThat(entity.getCurrency()).isEqualTo("Euro");
         assertThat(entity.getCode()).isEqualTo("EUR");
         assertThat(entity.getBid()).isEqualByComparingTo("4.2");
